@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "slug": "use-font-size-to-indicate-volume",
+      "locale": "en",
+      "title": "Use Font Size to Indicate Volume",
+      "summary": "Bigger dialogue text means the character is speaking louder.",
+      "type": [
+        "accessibility",
+        "design"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "https://file.detail.design/media/use-font-size-to-indicate-volume.png",
+          "alt": "Use Font Size to Indicate Volume",
+          "width": 1920,
+          "height": 1080,
+          "seenAt": "The Legend of Zelda: Breath of the Wild",
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAA2AGADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA+ScmLpIF7ZdEbZLDOsA03H6vJ62L8y5N5pTC9G/HtDwvGq0xZ19HmEtg7lTUF6RSzDgpwy3mypBEgHQKwIcASgr/xAAeEAACAwACAwEAAAAAAAAAAAAAAQIQEQMEEiAhMf/aAAgBAQABPwAVMiiKIvEcsh/okRhp1uLc9YCHPCc9qKONI67ir08iEjyJSHMUhTI8uEezltjImkhoSr6ffTBKnW0jLbNIsbG/TTyp3tYYYO//xAAbEQACAgMBAAAAAAAAAAAAAAAAARARAhIwQf/aAAgBAgEBPwCGeljymio1XX//xAAYEQACAwAAAAAAAAAAAAAAAAARIAASMP/aAAgBAwEBPwBBKsdf/9k="
+        }
+      ],
+      "publishedAt": "2026-11-30",
+      "draft": false,
+      "seo": {
+        "keywords": "dialogue typography, font size, speaking volume, subtitles, game UI, Breath of the Wild"
+      },
+      "fileModifiedAt": "2018-10-20T01:46:40.000Z"
+    },
+    {
+      "slug": "top-scroll-thumb-of-table",
+      "locale": "en",
+      "title": "Top Scroll Thumb of Table",
+      "type": [
+        "interactivity"
+      ],
+      "media": {
+        "type": "video",
+        "src": "https://file.detail.design/media/screen-recording-2026-10-29-at-11-55-35-yafw-balanced.mp4",
+        "alt": "Top Scroll Thumb of Table",
+        "width": 2992,
+        "height": 1114,
+        "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCABHAMADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQL/2gAMAwEAAhADEAAAAPD6bMtjDYxOkMToObYw2MNjDYw2M20znpgbxs2CSxCFqCxCoLYLAqAQZuS9OfU0ozneUilijKiKIoiiKIozneB059DYSZuYqLagsgqCoKg0yKgZuTXYOgTGCTOi6ZCAAAAAAmQ//8QAGxABAQEBAQADAAAAAAAAAAAAABEBQBACIDD/2gAIAQEAAT8ARERERERERERERETzGIifSIiIiIiIie6xnNrGc2sZzaxnLrWM5tYz3eTHxxmI3G55Eb+//8QAFBEBAAAAAAAAAAAAAAAAAAAAUP/aAAgBAgEBPwBz/8QAFBEBAAAAAAAAAAAAAAAAAAAAUP/aAAgBAwEBPwBz/9k="
+      },
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "draft": false,
+      "fileModifiedAt": "2018-10-20T01:46:40.000Z"
+    },
+    {
       "slug": "smarter-word-break",
       "locale": "en",
       "title": "Smarter Word Break",
@@ -529,19 +575,19 @@
       "media": [
         {
           "type": "video",
-          "src": "https://file.detail.design/announce-link-exit.mp4",
-          "alt": "Anchored Scrolling",
-          "width": 1114,
-          "height": 1194,
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCADOAMADASIAAhEBAxEB/8QAGgABAQEBAQEBAAAAAAAAAAAAAAECBQMEBv/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAD9kIAAAAAAAAAAAAVSXQy0MtDLQy0MtDLQzNwzKIAC6zo1cq0wNsDbI0yNMjSUSwxLIgALrOhnWKiStXGi1YiiVTVlEsMSyIAC6zos0rzeivO7EtQAAAlhiWRAAXWabuKaZVpkaZGmRpkaZGsxEiAACygAAAAAAACAABSlURRFEaGWhloZaGZuGJqEAlwZ8vL4Dp3iSu44Y7jh07nrwvtOtv5Pc9L502lEsMSyIBjcPg+Ds+Jw89rNcV2M1ytdTcc77fp9yfQ2YuqKCWGJZEAA1NEnpa8Z7K8NeqJoAAAEsMSyIAC2DdwNsDbA2wNsDbA2wNzIRAAACoKgqCoKgqCoLAAA/8QAIRABAAECBwEBAQAAAAAAAAAAEQECAwAQEhMUIDAEUED/2gAIAQEAAQIA/aAOh5AAAAB4R/BOJ7xkqqquc4nxmVV6xnOJ8Z6gAZzifEAAAM5xPeMgA8ZxPePBVV8lVVVVf2QAAAADuqq+8zNc3t/kcjkcjkRfpuxUq5TietWLlVdyb29vb29vU3bVyipXOcT1qxdpuUTb29vRoi3RbtUURGcZziesxVRNmfnn5+Px+PHz02KbUUgZziewadGjRoimKTvOJ7xmAeM4nxVVVVXxVVVVV/V//8QAGhABAQEBAQEBAAAAAAAAAAAAAAERMEBwgP/aAAgBAQADPwD82RERE8OMRERERvfFVVVVVfBVVVVVXvreGM7xERERPg3/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAECAQE/ABz/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAEDAQE/ABz/2Q=="
-        },
-        {
-          "type": "video",
           "src": "https://file.detail.design/describe-link-action.mp4",
           "alt": "Anchored Scrolling - Media 1",
           "width": 1920,
           "height": 968,
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCABhAMADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAIBAwQFBv/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/2gAMAwEAAhADEAAAAPIwsI4gPKSMEpBKrIsDzXI81zTwokwpKwgOJJAAAA6OWOjEI6CKykkBJAMQWETEACgAAAADKw8wwqvAi2BWOCDgktApMAAAAAAATdVtJu2bjjt3LDgHonPNHpw8wemg8zn9TzTz1HQwCgAAAAAD7+frO30eHuzeq/NbG+ldx9Op13xTcX04sCdDlZ8VteC+ilAAAmHBBwi+q406MlkuyzE/PezRz7Y6lfPzbxo51eeyxUaoS1KrHBJYHgAAGsCrZCJcM6dwhMwWZ0CyXAlAqAAkD//EACIQAAIDAAIBBQEBAAAAAAAAAAABAgMRElEUBBAgMEBhE//aAAgBAQABPwDTTTTTTTTTTTTTTTTTTTTTTTfkjDDPlppv2oSMGhj/ABoTNGxj/GhM038qQkcTicGcGcGcGcGcGcGcGcWZ9SIx0jVoqH0eO+jxn0eK+jxX0eI+jxH0eI+jxX0P0r6J0YThg/piVRKq9IUoVCFQhUIXp0eKujxV0eMujxkToRfUkXRJfTApKWiEkJo5IU0RkiODSG0iU0i21F9ielzJfTErkVWELRXH+wrSu0haSuLPUYWeq/pZ6r+ll2k5aP6UQISIzFM5kZEJitwsvLbyy5jsbOTGP44YYYJEUIUhTFMUxWDuLLidjZJiEjBowwwz4oQvZCF7SJj9kL2fx//EABsRAAICAwEAAAAAAAAAAAAAAAABERICMEBQ/9oACAECAQE/APTZYsTpaHiRx//EABkRAQEBAAMAAAAAAAAAAAAAAAEAETBAUP/aAAgBAwEBPwD0yyTiLZZ6X//Z"
+        },
+        {
+          "type": "video",
+          "src": "https://file.detail.design/announce-link-exit.mp4",
+          "alt": "Anchored Scrolling",
+          "width": 1114,
+          "height": 1194,
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCADOAMADASIAAhEBAxEB/8QAGgABAQEBAQEBAAAAAAAAAAAAAAECBQMEBv/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIQAxAAAAD9kIAAAAAAAAAAAAVSXQy0MtDLQy0MtDLQzNwzKIAC6zo1cq0wNsDbI0yNMjSUSwxLIgALrOhnWKiStXGi1YiiVTVlEsMSyIAC6zos0rzeivO7EtQAAAlhiWRAAXWabuKaZVpkaZGmRpkaZGsxEiAACygAAAAAAACAABSlURRFEaGWhloZaGZuGJqEAlwZ8vL4Dp3iSu44Y7jh07nrwvtOtv5Pc9L502lEsMSyIBjcPg+Ds+Jw89rNcV2M1ytdTcc77fp9yfQ2YuqKCWGJZEAA1NEnpa8Z7K8NeqJoAAAEsMSyIAC2DdwNsDbA2wNsDbA2wNzIRAAACoKgqCoKgqCoLAAA/8QAIRABAAECBwEBAQAAAAAAAAAAEQECAwAQEhMUIDAEUED/2gAIAQEAAQIA/aAOh5AAAAB4R/BOJ7xkqqquc4nxmVV6xnOJ8Z6gAZzifEAAAM5xPeMgA8ZxPePBVV8lVVVVf2QAAAADuqq+8zNc3t/kcjkcjkRfpuxUq5TietWLlVdyb29vb29vU3bVyipXOcT1qxdpuUTb29vRoi3RbtUURGcZziesxVRNmfnn5+Px+PHz02KbUUgZziewadGjRoimKTvOJ7xmAeM4nxVVVVXxVVVVV/V//8QAGhABAQEBAQEBAAAAAAAAAAAAAAERMEBwgP/aAAgBAQADPwD82RERE8OMRERERvfFVVVVVfBVVVVVXvreGM7xERERPg3/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAECAQE/ABz/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAEDAQE/ABz/2Q=="
         }
       ],
       "publishedAt": "2026-01-11T00:00:00.000Z",
@@ -642,21 +688,21 @@
       "media": [
         {
           "type": "video",
-          "src": "https://file.detail.design/use-live-text-formatter-to-highlight-2.mp4",
-          "alt": "Use Live Text Formatter to Highlight",
-          "width": 1712,
-          "height": 1080,
-          "credit": "https://x.com/AdamBartas/status/2035818097123176757",
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCAB5AMADASIAAhEBAxEB/8QAGgABAQEBAQEBAAAAAAAAAAAAAAECBQMEBv/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/9oADAMBAAIQAxAAAAD9iADM1BrOgAAAAAAAAACZuDTBNsU0kXTNNILc00AAAADON5MrUl0WNDNoiiVQAAAADONYS3A9HnTbI2yXTI0yNaxooAAAPPHp5plVRRbLFKRRKq3UoAAIVIMalkAABbKUsShULUFSnj5efx9OP3TmzfPpzmQ6jljqOWOo5Q6rlDq3kjrXk6Xrb5XtjXQfHZr7NfD7r8nO6HN7eXymZ14amVaZhuZLplGmRpka1509vb5d519d+dnf1/Zzfvz0/8QAHxABAAEFAAMBAQAAAAAAAAAAABEBAgMSExAwQCBQ/9oACAEBAAE/AP4cp+GUpSlKUpT7q/RVXzHiEIR76/RX8SlKfhqr4lKUp+Gqvtp6qq+IQj8whHsr4hCEfmEI9EpbNkpTRKUpomiUtm1GyUpSlPi65XI6urq6urq6urq6urq6urq6qZG7Zs2UuZL4X5XV1dnZ2dnZ2dnZ2dnZ2dlMy3KtyqZHRTIsuZqslzZs2bNmzZs2bNmzZs2bqXrcimV0W3sdzMyfDRRTxYxP/8QAGhEBAAMBAQEAAAAAAAAAAAAAAAECEhEwYP/aAAgBAgEBPwD4iKsMMMMMMMJqy4p4zDkLQ//EABsRAQADAQEBAQAAAAAAAAAAAAABERMCAxJg/9oACAEDAQE/APxHXdNWrVq0atWqPR9o6ei1rWta1omX1LiX/9k="
-        },
-        {
-          "type": "video",
           "src": "https://file.detail.design/use-live-text-formatter-to-highlight.mp4",
           "alt": "Use Live Text Formatter to Highlight",
           "width": 1144,
           "height": 720,
           "seenAt": "https://lue.studio",
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCAB5AMADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAIDBAEFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA+iYpcp2zGftxc5oDOaAzmjhAv0zmgM/bhAuGcsqSWkxrx0LRu9lUYF73oo3Dh3gHA6HRRuCq6kp0QmlJ3L6c2lb940vDocBQRYF0zQl2HndPVr5+uzQcY5xgmtlMsNWW5bTm0rdlaUAOTpMz5NWWazZtEM6jQsmjdk2azppOlnQAVlM+XVluW05dK6GVpQA4r8IR18PPn6XJfOpt6Z7UazjHQABWUz5dWa55qx610srSgAcOHReDC8HE6OJ0cXp0AFZTPl1ZbJbPO1pvbM0tyAWWSlVlwryXFuQYs0Omh8zliCppWHKMtIJl0ZbWaWh2W3YsUEDvUBzgMy9UF4lep05LsLKkelE4H//EAB0QAAIDAQEBAQEAAAAAAAAAAAECABESAyAQMED/2gAIAQEAAQIAlZznOc5znOc5znOc5zUEAC5znOcYxnOc5znOaMMMWKAKqqqqqqqqqqMMMMMWLB+F3rV+DCCCDFiQeiSxcueg6K4PyqKlWDRYkHklmZz0bqeq9UdGHkx40WJB5aOXZnZ9IeZ5lfJjxosSDy0cOrqyDmnNEQL5MeNFiQeSGVkbkeI4jkvNVA8GPGixIPVZzjGc15MeNFiQfxmPGiRIvm7u7u7u/BjxohQg3d2W1rWtavQN3dkuWKFGD73vZbWtau70G1vey7MxUqwfe9a1q7+3YNsxfeyxKxf1PwQxofP/xAAXEAEBAQEAAAAAAAAAAAAAAAABAHBA/9oACAEBAAM/AMcZ5mdM/8QAFxEBAAMAAAAAAAAAAAAAAAAAEQBAYP/aAAgBAgEBPwC6xwX/xAAZEQADAAMAAAAAAAAAAAAAAAABESAAQFD/2gAIAQMBAT8A3Vik2ZPR/9k="
+        },
+        {
+          "type": "video",
+          "src": "https://file.detail.design/use-live-text-formatter-to-highlight-2.mp4",
+          "alt": "Use Live Text Formatter to Highlight",
+          "width": 1712,
+          "height": 1080,
+          "credit": "https://x.com/AdamBartas/status/2035818097123176757",
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCAB5AMADASIAAhEBAxEB/8QAGgABAQEBAQEBAAAAAAAAAAAAAAECBQMEBv/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/9oADAMBAAIQAxAAAAD9iADM1BrOgAAAAAAAAACZuDTBNsU0kXTNNILc00AAAADON5MrUl0WNDNoiiVQAAAADONYS3A9HnTbI2yXTI0yNaxooAAAPPHp5plVRRbLFKRRKq3UoAAIVIMalkAABbKUsShULUFSnj5efx9OP3TmzfPpzmQ6jljqOWOo5Q6rlDq3kjrXk6Xrb5XtjXQfHZr7NfD7r8nO6HN7eXymZ14amVaZhuZLplGmRpka1509vb5d519d+dnf1/Zzfvz0/8QAHxABAAEFAAMBAQAAAAAAAAAAABEBAgMSExAwQCBQ/9oACAEBAAE/AP4cp+GUpSlKUpT7q/RVXzHiEIR76/RX8SlKfhqr4lKUp+Gqvtp6qq+IQj8whHsr4hCEfmEI9EpbNkpTRKUpomiUtm1GyUpSlPi65XI6urq6urq6urq6urq6urq6qZG7Zs2UuZL4X5XV1dnZ2dnZ2dnZ2dnZ2dlMy3KtyqZHRTIsuZqslzZs2bNmzZs2bNmzZs2bqXrcimV0W3sdzMyfDRRTxYxP/8QAGhEBAAMBAQEAAAAAAAAAAAAAAAECEhEwYP/aAAgBAgEBPwD4iKsMMMMMMMJqy4p4zDkLQ//EABsRAQADAQEBAQAAAAAAAAAAAAABERMCAxJg/9oACAEDAQE/APxHXdNWrVq0atWqPR9o6ei1rWta1omX1LiX/9k="
         }
       ],
       "publishedAt": "2026-03-17T00:00:00.000Z",
@@ -1004,6 +1050,15 @@
       "media": [
         {
           "type": "video",
+          "src": "https://file.detail.design/media/chat-minimap-8d1849c2-1.mov",
+          "alt": "Chat Minimap - Media 2",
+          "width": 830,
+          "height": 962,
+          "seenAt": "https://www.grok.ai",
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCADfAMADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAAD2gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACiKIoiiKIogAAABQQqCqIoiiKIoksEsKAABLgXmO1406zkOrkO14bOrOiY1grFNgAFJneTjnrkw1TLY5ugxtTe8aHPpkxaNAAAsUy0MXQzaJNDLQlBLBKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/EABsQAQADAQEBAQAAAAAAAAAAAAABERIwEIAg/9oACAEBAAE/APieVola1rWtf4nnK2mmmmmmmkSifJTylPGEeSnlKYZZZZZZZZUjyUq5UpSlKUpSvg//xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAECAQE/ACj/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAEDAQE/ACj/2Q=="
+        },
+        {
+          "type": "video",
           "src": "https://file.detail.design/chat-minimap-3.mp4",
           "alt": "Chat Minimap - Media 3",
           "width": 3168,
@@ -1020,15 +1075,6 @@
           "seenAt": "https://www.lobechat.com",
           "credit": "@lobehub",
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCABuAGADASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAAAAECAwQG/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhADEAAAAPjAAAAJRxmrHQUAAAByskvYWAAAAcsbhsAAAAGdYHcAAACWHLG8HoAAAAByxvB6EFQVBUFQZ575n//EABkQAAMBAQEAAAAAAAAAAAAAAAABETACEP/aAAgBAQABPwDFnQlkzo5yYznJjE8+tGQpSlKUpSlGIhCEIQhCEGJ5M6zZ1mzrTrRjzb8//8QAFhEBAQEAAAAAAAAAAAAAAAAAASBA/9oACAECAQE/AJad/wD/xAAUEQEAAAAAAAAAAAAAAAAAAABQ/9oACAEDAQE/ACv/2Q=="
-        },
-        {
-          "type": "video",
-          "src": "https://file.detail.design/media/chat-minimap-8d1849c2-1.mov",
-          "alt": "Chat Minimap - Media 2",
-          "width": 830,
-          "height": 962,
-          "seenAt": "https://www.grok.ai",
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCADfAMADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAAD2gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACiKIoiiKIogAAABQQqCqIoiiKIoksEsKAABLgXmO1406zkOrkO14bOrOiY1grFNgAFJneTjnrkw1TLY5ugxtTe8aHPpkxaNAAAsUy0MXQzaJNDLQlBLBKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/EABsQAQADAQEBAQAAAAAAAAAAAAABERIwEIAg/9oACAEBAAE/APieVola1rWtf4nnK2mmmmmmmkSifJTylPGEeSnlKYZZZZZZZZUjyUq5UpSlKUpSvg//xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAECAQE/ACj/xAAUEQEAAAAAAAAAAAAAAAAAAABw/9oACAEDAQE/ACj/2Q=="
         }
       ],
       "publishedAt": "2025-10-12",
@@ -1253,21 +1299,21 @@
       "media": [
         {
           "type": "video",
-          "src": "https://file.detail.design/figma-404.mp4",
-          "alt": "Interactive 404 Page",
-          "width": 1280,
-          "height": 720,
-          "seenAt": "www.figma.com",
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCABsAMADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQCBQYDAf/EABcBAQEBAQAAAAAAAAAAAAAAAAACAQP/2gAMAwEAAhADEAAAAMmxzs65w73D6syaj0yxqQyxqQy/un9xlzUBlzUBmZaOJQTtuWUu371nfJRJrD3dLe9OWita+1VA6hyOocvOvhzJhEkESfpyiwCXKy8K7nZrFZxbWi8LfUF9046m2qLfL9AAPCMOa41FSA/Kv6jkkuo37CYAAq0qIKsqReFv6DQdOOnt6m2y/QA59OQik4oc4z8POnkwZXZH+vLqAAKNplcoylNYy/oL++Wptqi3y/QAjIFeT3ghGw8EptSE+jHpGYAAeJuJFWi4hlZK/wA9d3y19tnbSasBH1rokDol6OCgNigNioNCwMi3p3R6piCDaeVj7Ct7dOOhczPXN0ZnQ0Xud9xop5zpFaH2hk289opbl9Kk6NuZU8225V+lkupzOnKPrf/EACQQAAIBAgYDAQEBAAAAAAAAAAABAgNRBBESExQxIEFhECEw/9oACAEBAAE/AEiFPMhh8xYV2OI7HEdjiOxxHY4jscR2OI7HEdjiOxxHY4jscV2FhXY45s5EYEEREJkEYenmUMPmRwiscRWOJ8OIrHEVjiKxxFY4iscRWOIrHEVjiKxxVY4qsPDfCWHNgjSNA1+Ul/TCR6MNBZIjTWRto20baNtG2jbRoRoRoRoRoRto20OkiVFDoGySpk4/lLswnowvSIdf7ZGk0DgVEVEMpdmD9GF6RDxbHI1msUzUahSF4SKhUGUuzB+jC9Ih14Nk5kqg6huiqG4bhCZF+EioVCTKPZg/RhekQ68JsqyJTZrZqYpM1MUmU2U/CRUKrJMo9mD9GF6RDrwmVIkoGg0CgaBQKcSHhIqlVkmUezB+jC9Ih14NEoDpG0bQqRtG0RgRXhIqlZkmUezB+jC9Ih145GlGg0Gg0mlGQl4SKxWJFLswfowvSINZGZmZmf8ArIrFYkUn/TCzyyMNWSSI11kchXN9XN9G+jfRvo3kbyN5G8jeRuo3TdN03R1CrUKshkGUauRSxWXsWM+nM+nM+nM+nM+nM+ixf0WL+nK+nK+nK+ixP05P05ByDfN8dcnWzJzz/ERbIzkKpK5uSubkrm5K5uSuKpK4pyuKcrmuVzXK4pyuRnIU5CkxSYpM1McmOTMxH//EABoRAAICAwAAAAAAAAAAAAAAAAARARAgMFD/2gAIAQIBAT8ApjHTHa2z1ZIz/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERMP/aAAgBAwEBPwAhCEIQhBbIWi0Wi2pcf//Z"
-        },
-        {
-          "type": "video",
           "src": "https://file.detail.design/interactive-404-page.mp4",
           "alt": "Interactive 404 Page",
           "width": 908,
           "height": 720,
           "credit": "https://x.com/abeyang/status/1913334847529238881",
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCACYAMADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EABkBAQEBAQEBAAAAAAAAAAAAAAABAgMEBf/aAAwDAQACEAMQAAAA+GpWIsM1SEx7AzcVy+jXTCvdnZZpvRZnLelY65ON58+eTPfHhFcPLQgGgAAYim1QiwgcgIWryZ0HOJeTQgcDAAABg60MtLsT0ZzZdOJiqkAAAEBomnkwAZYq00I2diKkmDErIkU0EjBACBUNOGDDTPQ6NcNCzOTWIgeYgHZL0ZhG+ZmqkQzqlp8lCoLVrQpGpEoKJdsTaGpgrMkQFOnv9GcLZ86jRGmmNLpmSNzSa6560peRUTMOUhoAqaro7OX0PozyM+nDyIA4UaBiBuWa1gzWJQCAAAAGiuru83q96MOnDUwVR8+sRkxAxAxAxAxIYgYANPS9cb986cw9F58w+YAOIAAAAAAAAAAAooOqqD35/8QAHRABAAMAAwEBAQAAAAAAAAAAAQACERASMCADQP/aAAgBAQABAgCBmfZBHd3dnVrYeDl8B3t23RqktLR4Jvnu7oli7ay874B16p8b27b5YFalWtqo+5AK9CoMtLR9sK1qV64rZsr6gVKlSatlV4zPKsrDjWzayszOqJ41lXs27NleAAMRjznycbu7wAZFV5IHwQI84V65FVsuwlStPggqsJUK4xVXeSUKUzkd1YSrqqq/JPzn5xE+xLdmy/ZPzfztYTx3fAlWl7Fh/kJWzLD/ACEJtpb+Q4//xAAUEAEAAAAAAAAAAAAAAAAAAACA/9oACAEBAAM/AGR//8QAIBEAAgICAgIDAAAAAAAAAAAAAAECAxEwBBIQMSAhQP/aAAgBAgEBPwDymZK59WR5WEPlD5A7yc8j+OTJ2Z2ZlmWZ2r9EYN617KIJjWpeyhlkcakUF1ZJYelIoRL7iW+9MCo//8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERUCD/2gAIAQMBAT8A6gil3noM/9k="
+        },
+        {
+          "type": "video",
+          "src": "https://file.detail.design/figma-404.mp4",
+          "alt": "Interactive 404 Page",
+          "width": 1280,
+          "height": 720,
+          "seenAt": "www.figma.com",
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCABsAMADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAQCBQYDAf/EABcBAQEBAQAAAAAAAAAAAAAAAAACAQP/2gAMAwEAAhADEAAAAMmxzs65w73D6syaj0yxqQyxqQy/un9xlzUBlzUBmZaOJQTtuWUu371nfJRJrD3dLe9OWita+1VA6hyOocvOvhzJhEkESfpyiwCXKy8K7nZrFZxbWi8LfUF9046m2qLfL9AAPCMOa41FSA/Kv6jkkuo37CYAAq0qIKsqReFv6DQdOOnt6m2y/QA59OQik4oc4z8POnkwZXZH+vLqAAKNplcoylNYy/oL++Wptqi3y/QAjIFeT3ghGw8EptSE+jHpGYAAeJuJFWi4hlZK/wA9d3y19tnbSasBH1rokDol6OCgNigNioNCwMi3p3R6piCDaeVj7Ct7dOOhczPXN0ZnQ0Xud9xop5zpFaH2hk289opbl9Kk6NuZU8225V+lkupzOnKPrf/EACQQAAIBAgYDAQEBAAAAAAAAAAABAgNRBBESExQxIEFhECEw/9oACAEBAAE/AEiFPMhh8xYV2OI7HEdjiOxxHY4jscR2OI7HEdjiOxxHY4jscV2FhXY45s5EYEEREJkEYenmUMPmRwiscRWOJ8OIrHEVjiKxxFY4iscRWOIrHEVjiKxxVY4qsPDfCWHNgjSNA1+Ul/TCR6MNBZIjTWRto20baNtG2jbRoRoRoRoRoRto20OkiVFDoGySpk4/lLswnowvSIdf7ZGk0DgVEVEMpdmD9GF6RDxbHI1msUzUahSF4SKhUGUuzB+jC9Ih14Nk5kqg6huiqG4bhCZF+EioVCTKPZg/RhekQ68JsqyJTZrZqYpM1MUmU2U/CRUKrJMo9mD9GF6RDrwmVIkoGg0CgaBQKcSHhIqlVkmUezB+jC9Ih14NEoDpG0bQqRtG0RgRXhIqlZkmUezB+jC9Ih145GlGg0Gg0mlGQl4SKxWJFLswfowvSINZGZmZmf8ArIrFYkUn/TCzyyMNWSSI11kchXN9XN9G+jfRvo3kbyN5G8jeRuo3TdN03R1CrUKshkGUauRSxWXsWM+nM+nM+nM+nM+nM+ixf0WL+nK+nK+nK+ixP05P05ByDfN8dcnWzJzz/ERbIzkKpK5uSubkrm5K5uSuKpK4pyuKcrmuVzXK4pyuRnIU5CkxSYpM1McmOTMxH//EABoRAAICAwAAAAAAAAAAAAAAAAARARAgMFD/2gAIAQIBAT8ApjHTHa2z1ZIz/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERMP/aAAgBAwEBPwAhCEIQhBbIWi0Wi2pcf//Z"
         }
       ],
       "publishedAt": "2025-12-27",
@@ -2035,6 +2081,14 @@
       ],
       "media": [
         {
+          "type": "image",
+          "src": "https://file.detail.design/kepano-and-notion.jpeg",
+          "alt": "Bring Life to AI Features",
+          "width": 2058,
+          "height": 1882,
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCABYAGADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAECAwQG/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAD3BGZ2vCzTK8yN+boLAAA5ufo5inmHZrz9JDAAB1FmXL1c5iOjfox1BCGKS7zsWWuEpWVy7iq5gZSVILixYb5S41oS3cXcyJ0JyVUWNAAA0AmAIBsD/8QAGxAAAwEAAwEAAAAAAAAAAAAAAAECERASIAP/2gAIAQEAAT8Aq8JsT5usFZL82iXjJo7mlrRS9JNNN4+hp2FZD4z1aGuEfP2iyjRHz9ooqToTBE+kIaGjqJCQ/GCEUUzsSyR+kUVxJI/KEUNHU6koflC46mHUwZhhhhgj/8QAGhEAAQUBAAAAAAAAAAAAAAAAAQAQESAwQP/aAAgBAgEBPwDiKmpYZf/EABYRAAMAAAAAAAAAAAAAAAAAAAEwQP/aAAgBAwEBPwCgM//Z"
+        },
+        {
           "type": "video",
           "src": "https://file.detail.design/media/Notion-ai.mp4",
           "alt": "Bring Life to AI Features",
@@ -2042,14 +2096,6 @@
           "height": 1080,
           "seenAt": "www.notion.so",
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCAC4AMADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAIFAQMEBv/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/2gAMAwEAAhADEAAAAPL133ni2s5GLIRizhHK+EkrBJKwSStpILGkYshGy0pE51fCdLEm2e3p06HnPQHnX1KeRPWp5jtzVQ6HNuzpxfsx5z0B509akaPeiHO3EtlXpz6AAABmMHn8nt8U3y9Xm9U16WxtctAAAFZSbDuQznbiWyr059AAAAADnw9KHn7M6mmpmgAAKyk2HchnO3EtlXpz6AAAAAGZoZoGgAAAAKyk2HchnO3EtFTrw6D7z0cUGFBsANwNMDRQYQHXMJ0O3EEtRbRRfHF0DQ0ADQAAAAxWwU0DNwnw7kQS1FtFJ+TK4gj7z2x9TZWFBhRWzMhhQYUpl1U8ES1FEtRbRQZXMGDDQzTQNDM0lzNwA0zGUMzDxxLcWxLUW2UHOlia2yoPgmtoowIPkqZ0ETWKVOvM5rvOvNGqyU52YPvl+h6RmK5ICuSArkgK5ICuSArkgK5ICtzmLXu4+LnvHeb18mbw6hnT6AAAAAAAAAAAABgGACIB/8QAIxABAAEEAQMFAQAAAAAAAAAAAAMBAhETFARBYRASIDBAMf/aAAgBAQABPwClFLGpqampqampqampqampqampqampqVjVtWW5RxZW9O47juO47jtDQ0NDQ0NDQ47j+HHcdx1enSQ4SW4Q0QWLImqjVRqo1UViVja2t7KPZR7GtSNSJqaqNVGqi6JNYmogdOj+NVaMKq3PcpVSilFFPhenT90Dp0fywwvovqpVGtox8r0/dP3QOnR/Revopajop8706fugdOj+i6i6xSxbb9F6dP3QOnR/RVhhT6L06dA6dH+O9OnQOnR/jvTp+6B06xn0z65+29On7oECxllllln6Mssssrv4nT90HZAs/Hd/E6dAgWfju/idOgQLGfXLP0Z+V38Tp0HZAt/HcnToOyBb+LK6qZOg7IFv4a+lUydAgWMMMMMMfLDDHrX0qmToECyjDDDDDDHrhhhhhj0qquqlqmQ1QXrJKNlGyjZRso2UbKNlGyjZRso2UbKNlGyjZRsoukXSLpEl6WqO7COXC3qHI8uT5cny5PlyfLk+XJ8uT5cny5PlyfLk+XJ8uT5cjy5HlXqFZlZl8i+5SqkmG5ubqt1W6rdVuq3Vbqt1W6rdVuq3Vbqt1W5ubWxW9W5//8QAGhEAAgIDAAAAAAAAAAAAAAAAAAERMBJAYP/aAAgBAgEBPwDdfM4kVpjt/8QAGxEAAgIDAQAAAAAAAAAAAAAAAREAMAISQFD/2gAIAQMBAT8A4VFXjDY/XfLtYRBb/9k="
-        },
-        {
-          "type": "image",
-          "src": "https://file.detail.design/kepano-and-notion.jpeg",
-          "alt": "Bring Life to AI Features",
-          "width": 2058,
-          "height": 1882,
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCABYAGADASIAAhEBAxEB/8QAGQAAAwEBAQAAAAAAAAAAAAAAAAECAwQG/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/9oADAMBAAIQAxAAAAD3BGZ2vCzTK8yN+boLAAA5ufo5inmHZrz9JDAAB1FmXL1c5iOjfox1BCGKS7zsWWuEpWVy7iq5gZSVILixYb5S41oS3cXcyJ0JyVUWNAAA0AmAIBsD/8QAGxAAAwEAAwEAAAAAAAAAAAAAAAECERASIAP/2gAIAQEAAT8Aq8JsT5usFZL82iXjJo7mlrRS9JNNN4+hp2FZD4z1aGuEfP2iyjRHz9ooqToTBE+kIaGjqJCQ/GCEUUzsSyR+kUVxJI/KEUNHU6koflC46mHUwZhhhhgj/8QAGhEAAQUBAAAAAAAAAAAAAAAAAQAQESAwQP/aAAgBAgEBPwDiKmpYZf/EABYRAAMAAAAAAAAAAAAAAAAAAAEwQP/aAAgBAwEBPwCgM//Z"
         }
       ],
       "publishedAt": "2026-01-05",
@@ -2317,6 +2363,15 @@
       "media": [
         {
           "type": "video",
+          "src": "https://file.detail.design/pin-and-unpin-icon.mp4",
+          "alt": "Paperclip pin icon that opens on hover in Obsidian's Velocity theme",
+          "width": 1920,
+          "height": 874,
+          "seenAt": "https://obsidian.md",
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCABYAMADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/2gAMAwEAAhADEAAAAPlKrVjF7u3A6Wch0pMDpRzPejA6SOQ6Az6FS9XR59Z36L86o9Xq8r0F+Q0563z6HztrpOZm5izYwDd42amSSzJG5g1tTJpWDPT9XxPYzfknNbwwGhgU5YCDS8maTJI5SWnDq1IAg7/X8b1s35eprWGwaAYhqBNAIGIGIGIGIG5Z2+r5Ppr87UVedktq6iwm1LmqCS2ZmrMTYMTdnOdLOWuih+ly9y/LsNcmwV0EWBmlgt2FtWErACgq7CUoDToA/8QAHRAAAgMAAwEBAAAAAAAAAAAAARECAxIAEyAQMP/aAAgBAQABAgBZxjGMYxjAhjGMRhAQkLOzsjOBAASASSSAyQkBzfZ2iyudRBB1rWtPTYLbeta1qM6pUl61rWtPWgW23pvjiaTQfQ8D8jyPKeUH2/gLbbbb4OU8pP5Ntv63yPKuUnyl+0eVcq9JHykkkkoioVDwCDw/FnOcYxjHX19YrrhXHwwX8AEcCGMYwKxX1dQqjCI//8QAFxABAAMAAAAAAAAAAAAAAAAAEQBAcP/aAAgBAQADPwCiQ3b/xAAYEQEBAQEBAAAAAAAAAAAAAAARAAEwUP/aAAgBAgEBPwBmZmZme+9N8X//xAAZEQADAQEBAAAAAAAAAAAAAAAAAREwEED/2gAIAQMBAT8AhCEIQhO3izQs0LRej//Z"
+        },
+        {
+          "type": "video",
           "src": "https://file.detail.design/animated-sidebar-icon.mp4",
           "alt": "Animated State-Based Icons",
           "width": 2008,
@@ -2324,15 +2379,6 @@
           "seenAt": "https://linear.app",
           "credit": "https://x.com/pacovitiello/status/2001722770233925828",
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCACGAMADASIAAhEBAxEB/8QAGgABAQEBAQEBAAAAAAAAAAAAAAECAwQFBv/EABQBAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhADEAAAAP2wAAAAAAAEsIgpBrOigAAAAAAASwzLkM03rGioKgqCoKgqCoKgsCZ0MNwmNec9jUIoiiKIoiiKIsIQTnk7ufQz4/Z4z6QAAAAAAEsMzWTjneTXXn0J4/Z4z6IAAAAAAEsMyw453g315dSeL2eM9zMOmsbAAAAAEsJnWTlm4OvTl0Hj9fkPdOgzqiKIoiiKIok1DOdQ451k3059TPj9vmPcAAAAAABAzA5YDfUGA//EAB0QAAICAwEBAQAAAAAAAAAAAAABAhEDEEAwIFD/2gAIAQEAAT8A/PXG9Xpcj+EX0OXLWmTfHZZepGXiY2WJ6kZeJjKIiJGXiY9IRIy8THpCJGXV8DHpCJGUssT92PSESMo9L3ZLUREjKUUJe7HpCJGUorgY9IQzJHiY0UJC1KJ//8QAFBEBAAAAAAAAAAAAAAAAAAAAYP/aAAgBAgEBPwBZ/8QAFBEBAAAAAAAAAAAAAAAAAAAAYP/aAAgBAwEBPwBZ/9k="
-        },
-        {
-          "type": "video",
-          "src": "https://file.detail.design/pin-and-unpin-icon.mp4",
-          "alt": "Paperclip pin icon that opens on hover in Obsidian's Velocity theme",
-          "width": 1920,
-          "height": 874,
-          "seenAt": "https://obsidian.md",
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////2wBDARISEhITEhQWFhQcHhseHCkmIiImKT4sMCwwLD5eO0U7O0U7XlNlUk1SZVOWdmhodpatkYqRrdK8vNL/+///////wgARCABYAMADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgP/2gAMAwEAAhADEAAAAPlKrVjF7u3A6Wch0pMDpRzPejA6SOQ6Az6FS9XR59Z36L86o9Xq8r0F+Q0563z6HztrpOZm5izYwDd42amSSzJG5g1tTJpWDPT9XxPYzfknNbwwGhgU5YCDS8maTJI5SWnDq1IAg7/X8b1s35eprWGwaAYhqBNAIGIGIGIGIG5Z2+r5Ppr87UVedktq6iwm1LmqCS2ZmrMTYMTdnOdLOWuih+ly9y/LsNcmwV0EWBmlgt2FtWErACgq7CUoDToA/8QAHRAAAgMAAwEBAAAAAAAAAAAAARECAxIAEyAQMP/aAAgBAQABAgBZxjGMYxjAhjGMRhAQkLOzsjOBAASASSSAyQkBzfZ2iyudRBB1rWtPTYLbeta1qM6pUl61rWtPWgW23pvjiaTQfQ8D8jyPKeUH2/gLbbbb4OU8pP5Ntv63yPKuUnyl+0eVcq9JHykkkkoioVDwCDw/FnOcYxjHX19YrrhXHwwX8AEcCGMYwKxX1dQqjCI//8QAFxABAAMAAAAAAAAAAAAAAAAAEQBAcP/aAAgBAQADPwCiQ3b/xAAYEQEBAQEBAAAAAAAAAAAAAAARAAEwUP/aAAgBAgEBPwBmZmZme+9N8X//xAAZEQADAQEBAAAAAAAAAAAAAAAAAREwEED/2gAIAQMBAT8AhCEIQhO3izQs0LRej//Z"
         }
       ],
       "publishedAt": "2025-12-19T00:00:00.000Z",
@@ -2579,19 +2625,19 @@
       "media": [
         {
           "type": "image",
-          "src": "https://file.detail.design/color-string-chip.png",
-          "alt": "Color String Preview - Visual chip displaying color next to hex code",
-          "width": 1644,
-          "height": 298,
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAARAGADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAIBAwb/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAADxV8+gAZJSBaBfPZMoNBkgwAAP/8QAGRABAQEBAQEAAAAAAAAAAAAAABIBEQIw/9oACAEBAAE/APOJSlLjjjjjjcedUpSlKUpSm6z6f//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQIBAT8AT//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQMBAT8AT//Z"
-        },
-        {
-          "type": "image",
           "src": "https://file.detail.design/color-string-chip-2.png",
           "alt": "Color String Preview - Visual chip displaying color next to hex code",
           "width": 550,
           "height": 348,
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAA9AGADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAMEAQIFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA+Qqhq3mhfQTrvyXzy5ZLlGCOK1ibYrBiHTDWxuGKYk5MDvDkXbHUNmdOY+bStKg6OQZxnAyiRg/Eg4UDRWDhIPRqz//EABwQAAMBAQEBAQEAAAAAAAAAAAABAhIRAxATIf/aAAgBAQABPwCKJr5U9H5jgwYMGTI0SyBM6hJMcIwhyjhwyi5IPNFDrjJ9D9B+hVmjQqKoghlMpCTJhsfmVJkyKSkQeaKKYqJ9EP0RVo0aFSKohEPhTKRk4zjMsyzLMspMgX3iOI4jiP4cRxFks0zTNM0zTNM0zTNM0ymz/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERQP/aAAgBAgEBPwCsuf8A/8QAFhEBAQEAAAAAAAAAAAAAAAAAEQBA/9oACAEDAQE/ACM//9k="
+        },
+        {
+          "type": "image",
+          "src": "https://file.detail.design/color-string-chip.png",
+          "alt": "Color String Preview - Visual chip displaying color next to hex code",
+          "width": 1644,
+          "height": 298,
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAARAGADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAIBAwb/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAADxV8+gAZJSBaBfPZMoNBkgwAAP/8QAGRABAQEBAQEAAAAAAAAAAAAAABIBEQIw/9oACAEBAAE/APOJSlLjjjjjjcedUpSlKUpSm6z6f//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQIBAT8AT//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQMBAT8AT//Z"
         }
       ],
       "publishedAt": "2025-12-13",
@@ -3099,21 +3145,21 @@
       "media": [
         {
           "type": "image",
-          "src": "https://file.detail.design/media/dynamic-favicon-bbf13cf7.png",
-          "alt": "Dynamic Favicon - Media 1",
-          "width": 592,
-          "height": 160,
-          "seenAt": "github.com",
-          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAAaAGADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAgMAAQYEB//EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA28Gg4EGxUG2kw8vpswYLj7OPU9vBic2Eho67sGjEDNaTNmC4+zj1P//EAB4QAAIABwEBAAAAAAAAAAAAAAABBAUQERIxMgIg/9oACAEBAAE/AGy9EzIyMi565ZNNMi+3R/aHyyaaZF9ujGZCLGJiWHpkz0yL7dGeqeBVY9MmfLIvt0//xAAUEQEAAAAAAAAAAAAAAAAAAAAw/9oACAECAQE/AE//xAAUEQEAAAAAAAAAAAAAAAAAAAAw/9oACAEDAQE/AE//2Q=="
-        },
-        {
-          "type": "image",
           "src": "https://file.detail.design/media/dynamic-favicon-9d34316e-1.png",
           "alt": "Dynamic Favicon - Media 2",
           "width": 604,
           "height": 186,
           "seenAt": "vercel.com",
           "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAAeAGADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAAMBAgQFBv/EABgBAQADAQAAAAAAAAAAAAAAAAABAgME/9oADAMBAAIQAxAAAAD0WDtpw6eX0NLB90G/M+FyTaLFgDBn0Z4toYps1sSAATdTBoB//8QAHRAAAgICAwEAAAAAAAAAAAAAAAEDEQIQBBIhIP/aAAgBAQABPwCeKx8f0XGIIuphSRaL2tyYnRGMaFjRZ2LL+ZDt6YMRRW7E9yI6+mCF9Y7/AP/EABgRAQADAQAAAAAAAAAAAAAAAAECAyAA/9oACAECAQE/AJVEno1Bk1//xAAYEQADAQEAAAAAAAAAAAAAAAABAgMgAP/aAAgBAwEBPwBbFRzXLDJ1/9k="
+        },
+        {
+          "type": "image",
+          "src": "https://file.detail.design/media/dynamic-favicon-bbf13cf7.png",
+          "alt": "Dynamic Favicon - Media 1",
+          "width": 592,
+          "height": 160,
+          "seenAt": "github.com",
+          "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAAaAGADASIAAhEBAxEB/8QAGgAAAgMBAQAAAAAAAAAAAAAAAgMAAQYEB//EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA28Gg4EGxUG2kw8vpswYLj7OPU9vBic2Eho67sGjEDNaTNmC4+zj1P//EAB4QAAIABwEBAAAAAAAAAAAAAAABBAUQERIxMgIg/9oACAEBAAE/AGy9EzIyMi565ZNNMi+3R/aHyyaaZF9ujGZCLGJiWHpkz0yL7dGeqeBVY9MmfLIvt0//xAAUEQEAAAAAAAAAAAAAAAAAAAAw/9oACAECAQE/AE//xAAUEQEAAAAAAAAAAAAAAAAAAAAw/9oACAEDAQE/AE//2Q=="
         }
       ],
       "publishedAt": "2025-10-15T00:00:00.000Z",
@@ -3305,6 +3351,6 @@
       "fileModifiedAt": "2018-10-20T01:46:40.000Z"
     }
   ],
-  "total": 126,
+  "total": 128,
   "hasMore": true
 }

@@ -1,0 +1,27 @@
+{
+  "slug": "use-font-size-to-indicate-volume",
+  "locale": "en",
+  "title": "Use Font Size to Indicate Volume",
+  "summary": "Bigger dialogue text means the character is speaking louder.",
+  "type": [
+    "accessibility",
+    "design"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "src": "https://file.detail.design/media/use-font-size-to-indicate-volume.png",
+      "alt": "Use Font Size to Indicate Volume",
+      "width": 1920,
+      "height": 1080,
+      "seenAt": "The Legend of Zelda: Breath of the Wild",
+      "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAA2AGADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAECAwQFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA+ScmLpIF7ZdEbZLDOsA03H6vJ62L8y5N5pTC9G/HtDwvGq0xZ19HmEtg7lTUF6RSzDgpwy3mypBEgHQKwIcASgr/xAAeEAACAwACAwEAAAAAAAAAAAAAAQIQEQMEEiAhMf/aAAgBAQABPwAVMiiKIvEcsh/okRhp1uLc9YCHPCc9qKONI67ir08iEjyJSHMUhTI8uEezltjImkhoSr6ffTBKnW0jLbNIsbG/TTyp3tYYYO//xAAbEQACAgMBAAAAAAAAAAAAAAAAARARAhIwQf/aAAgBAgEBPwCGeljymio1XX//xAAYEQACAwAAAAAAAAAAAAAAAAARIAASMP/aAAgBAwEBPwBBKsdf/9k="
+    }
+  ],
+  "publishedAt": "2026-11-30",
+  "draft": false,
+  "seo": {
+    "keywords": "dialogue typography, font size, speaking volume, subtitles, game UI, Breath of the Wild"
+  },
+  "mdxSource": "\"use strict\";\nconst {Fragment: _Fragment, jsx: _jsx, jsxs: _jsxs} = arguments[0];\nfunction _createMdxContent(props) {\n  const _components = {\n    code: \"code\",\n    em: \"em\",\n    p: \"p\",\n    ...props.components\n  };\n  return _jsxs(_Fragment, {\n    children: [_jsxs(_components.p, {\n      children: [\"In \", _jsx(_components.em, {\n        children: \"The Legend of Zelda: Breath of the Wild\"\n      }), \", dialogue boxes change their font size to match how loudly a character speaks. A normal line is set at the regular size; when Purah raises her voice, the text gets noticeably larger.\"]\n    }), \"\\n\", _jsx(_components.p, {\n      children: \"Text has no volume of its own, so the game borrows one from typography: size reads as loudness, the same way it does in comics. Most of the dialogue is unvoiced, so this is how anyone — including players who are deaf, hard of hearing or playing muted — \\\"hears\\\" the shout.\"\n    }), \"\\n\", _jsxs(_components.p, {\n      children: [\"Captions usually flatten tone into a \", _jsx(_components.code, {\n        children: \"[shouting]\"\n      }), \" tag. Size carries it without interrupting the line, and the same idea fits subtitles, voice-message transcripts and live captions.\"]\n    })]\n  });\n}\nfunction MDXContent(props = {}) {\n  const {wrapper: MDXLayout} = props.components || ({});\n  return MDXLayout ? _jsx(MDXLayout, {\n    ...props,\n    children: _jsx(_createMdxContent, {\n      ...props\n    })\n  }) : _createMdxContent(props);\n}\nreturn {\n  default: MDXContent\n};\n"
+}

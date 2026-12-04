@@ -1,7 +1,7 @@
 {
   "source": "https://detail.design",
   "locale": "en",
-  "captured_at": "2026-10-26",
+  "captured_at": "2026-12-04",
   "catalog_endpoint": "/api/details?locale=en&page=N",
   "detail_endpoint": "/api/detail-content?slug={slug}&locale=en",
   "catalog_pages_fetched": [
@@ -17,9 +17,10 @@
     9,
     10
   ],
-  "catalog_entries": 126,
-  "full_detail_payloads": 126,
+  "catalog_entries": 128,
+  "full_detail_payloads": 128,
   "empty_mdx_source": [
+    "top-scroll-thumb-of-table",
     "human-generated-em-dash",
     "hold-option-for-underlying-details",
     "name-derived-placeholder",

@@ -9,19 +9,19 @@
   "media": [
     {
       "type": "image",
-      "src": "https://file.detail.design/color-string-chip.png",
-      "alt": "Color String Preview - Visual chip displaying color next to hex code",
-      "width": 1644,
-      "height": 298,
-      "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAARAGADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAIBAwb/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAADxV8+gAZJSBaBfPZMoNBkgwAAP/8QAGRABAQEBAQEAAAAAAAAAAAAAABIBEQIw/9oACAEBAAE/APOJSlLjjjjjjcedUpSlKUpSm6z6f//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQIBAT8AT//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQMBAT8AT//Z"
-    },
-    {
-      "type": "image",
       "src": "https://file.detail.design/color-string-chip-2.png",
       "alt": "Color String Preview - Visual chip displaying color next to hex code",
       "width": 550,
       "height": 348,
       "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAA9AGADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAMEAQIFBv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/aAAwDAQACEAMQAAAA+Qqhq3mhfQTrvyXzy5ZLlGCOK1ibYrBiHTDWxuGKYk5MDvDkXbHUNmdOY+bStKg6OQZxnAyiRg/Eg4UDRWDhIPRqz//EABwQAAMBAQEBAQEAAAAAAAAAAAABAhIRAxATIf/aAAgBAQABPwCKJr5U9H5jgwYMGTI0SyBM6hJMcIwhyjhwyi5IPNFDrjJ9D9B+hVmjQqKoghlMpCTJhsfmVJkyKSkQeaKKYqJ9EP0RVo0aFSKohEPhTKRk4zjMsyzLMspMgX3iOI4jiP4cRxFks0zTNM0zTNM0zTNM0ymz/8QAFxEAAwEAAAAAAAAAAAAAAAAAAAERQP/aAAgBAgEBPwCsuf8A/8QAFhEBAQEAAAAAAAAAAAAAAAAAEQBA/9oACAEDAQE/ACM//9k="
+    },
+    {
+      "type": "image",
+      "src": "https://file.detail.design/color-string-chip.png",
+      "alt": "Color String Preview - Visual chip displaying color next to hex code",
+      "width": 1644,
+      "height": 298,
+      "thumbnail": "data:image/jpeg;base64,/9j/2wBDABAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////2wBDARAQEBAREBIUFBIZGxgbGSUiHx8iJTgoKygrKDhVNT41NT41VUtbSkVKW0uHal5eaoecg3yDnL2pqb3u4u7/////wgARCAARAGADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAIBAwb/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIQAxAAAADxV8+gAZJSBaBfPZMoNBkgwAAP/8QAGRABAQEBAQEAAAAAAAAAAAAAABIBEQIw/9oACAEBAAE/APOJSlLjjjjjjcedUpSlKUpSm6z6f//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQIBAT8AT//EABQRAQAAAAAAAAAAAAAAAAAAADD/2gAIAQMBAT8AT//Z"
     }
   ],
   "publishedAt": "2025-12-13",
